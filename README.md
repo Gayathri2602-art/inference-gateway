@@ -1,4 +1,5 @@
 # Inference Gateway (Go)
+Designed to sit in front of QuantGate, a tiered edge-AI inference service.
 
 A small, concurrent HTTP gateway that sits in front of an ML model service.
 It caches repeated requests, limits how many model calls run at once, and
